@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ChevronRight, DollarSign, Lightbulb, TrendingUp, Handshake, CheckCircle, Menu, X } from 'lucide-react';
 
 const App = () => {
-  const [activeSection, setActiveSection] = useState('home');
+  const [ activeSection, setActiveSection] = useState('home');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const scrollToSection = (id) => {
@@ -314,7 +314,7 @@ const App = () => {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
             <div className="navbar-logo-container">
               <Handshake className="text-blue-500 w-8 h-8 transition hover-rotate" />
-              <span className="font-bold text-xl tracking-tight text-gray-950">CapitalConnect</span>
+              <span className="font-bold text-xl tracking-tight text-gray-950">CrowdWave</span>
             </div>
             <div className="navbar-links hidden-mobile">
               <button onClick={() => scrollToSection('home')} className="nav-button transition">Home</button>
